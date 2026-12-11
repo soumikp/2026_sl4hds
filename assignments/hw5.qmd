@@ -8,6 +8,7 @@ subtitle: "Decision trees; Ensemble learning"
 - 📝 [Template (.Rmd)](hw5/assignment5_blank.Rmd) — start here; the code is written, you interpret the results
 - 📄 [Assignment (PDF)](hw5/assignment5_blank.pdf) — readable version of the questions, with the output
 - 📊 [Data (assign3_data.csv)](hw5/assign3_data.csv) — same data as Assignments 3 and 4, Part B
+- ✅ [Solutions (PDF)](hw5/assignment5_solutions.pdf)
 
 This is a short assignment: two theory problems (20 points each) and ten results to interpret (6 points each).
 
